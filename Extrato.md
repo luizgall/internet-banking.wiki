@@ -7,7 +7,7 @@
 
 **constructor** (`http: HttpClient, token: TokenService`)
 
-### public getExtract()
+### _public getExtract()_
 
 * **Descrição:** A função getExtract() recebe três parâmetros e faz a autenticação na [API de extrato](https://ng-bankline.herokuapp.com/api/extrato);
 
