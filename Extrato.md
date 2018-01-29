@@ -1,5 +1,14 @@
-## public getExtract(apiKey, account, cb)
+## ExtratoComponent
+**selector:** `app-extrato`
 
-* **Descrição:** A função getExtract() recebe dois parâmetros (`account` e `cb`) e faz a autenticação na [API de extrato](https://ng-bankline.herokuapp.com/api/extrato);
+**constructor** (`extratoService: ExtratoService, http: HttpClient, global: Globals, token:TokenService`)
 
-* **Parâmetros:** `apiKey`(any), `account`(any), `cb`(any);
+## ExtratoService
+
+**constructor** (`http: HttpClient, token: TokenService`)
+
+### public getExtract()
+
+* **Descrição:** A função getExtract() recebe três parâmetros e faz a autenticação na [API de extrato](https://ng-bankline.herokuapp.com/api/extrato);
+
+* **Parâmetros:** `apiKey:any, account:any, cb:any`
