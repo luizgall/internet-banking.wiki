@@ -1,5 +1,13 @@
-## public transfer(account, password, value, dest )
+## TransferenciaComponent
+**selector:** `app-transferencia`
 
-* **Descrição:** A função transfer() recebe quatro parâmetros (`token`, `value`, `dest` e `cb`) e faz a autenticação na [API de transferência](https://ng-bankline.herokuapp.com/api/transferencia);
+**constructor** (`http: HttpClient, transferenciaService: TransferenciaService, router: Router, global: Globals, toasterService: ToasterService, token: TokenService`)
 
-* **Parâmetros:** `account`(number), `password`(number), `value`(number), `dest`(number);
+## TransferenciaService
+**constructor** (`http: HttpClient, token:TokenService`)
+
+### _public transfer()_
+
+* **Descrição:** A função transfer() recebe seis parâmetros e faz a autenticação na [API de transferência](https://ng-bankline.herokuapp.com/api/transferencia);
+
+* **Parâmetros:** (`email, apiKey, token, value, dest, cb`)
