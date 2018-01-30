@@ -1,11 +1,25 @@
 ## ExtratoComponent
 **selector:** `app-extrato`
 
-**constructor** `(extratoService: ExtratoService, http: HttpClient, global: Globals, token:TokenService)`
-
+```
+constructor(
+		private extratoService: ExtratoService, 
+		private http: HttpClient, 
+		private toaster: ToasterService,
+		public token: TokenService,
+		public userData: UserDataService,
+		
+	) {
+	}
+```
 ## ExtratoService
 
-**constructor** (`http: HttpClient, token: TokenService`)
+```
+constructor(
+		private http: HttpClient,
+		public token: TokenService
+	) {}
+```
 
 ### _public getExtract()_
 
