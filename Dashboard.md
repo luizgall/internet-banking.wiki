@@ -11,3 +11,5 @@ constructor(
 	public userData: UserDataService
 )
 ```
+
+* **Descrição:** Componente responsável pela tela principal, após o login do usuário. Nela são mostrados os dados como nome, conta, saldo e extrato.
