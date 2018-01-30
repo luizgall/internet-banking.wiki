@@ -3,22 +3,28 @@
 
 ```
 constructor(
-		private extratoService: ExtratoService, 
-		private http: HttpClient, 
-		private toaster: ToasterService,
-		public token: TokenService,
-		public userData: UserDataService,
-		
-	) {
-	}
+	private extratoService: ExtratoService, 
+	private http: HttpClient, 
+	private toaster: ToasterService,
+	public token: TokenService,
+	public userData: UserDataService,	
+) {
+}
 ```
+
+* **Descrição:** Componente responsável pelo extrato da conta.
+
+### _applyFilter()_
+
+* **Descrição:** Função utilizada para filtrar os extratos do cliente. É exigido que se passe uma `string` como parâmetro.
+
 ## ExtratoService
 
 ```
 constructor(
-		private http: HttpClient,
-		public token: TokenService
-	) {}
+	private http: HttpClient,
+	public token: TokenService
+) {}
 ```
 
 ### _public getExtract()_
