@@ -9,6 +9,8 @@ constructor(
 ){}
 ```
 
+* **Descrição:** Componente responsável pelo formulário de login
+
 
 ## LoginService
 ```
