@@ -12,3 +12,5 @@ export class TokenService {
 
 }
 ```
+
+* **Descrição:** Serviço utilizado para salvar e autenticar informações do usuário.
