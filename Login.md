@@ -2,11 +2,24 @@
 
 * **selector:** `app-login`
 
-* **constructor** (`loginService:LoginService, global:Globals`)
+```
+constructor(
+	private loginService: LoginService, 
+	public userData: UserDataService
+){}
+```
 
 
 ## LoginService
-* **constructor** (`http:HttpClient, router:Router, toasterService:ToasterService, token:TokenService`)
+```
+constructor(
+	private http: HttpClient, 
+	private router: Router,
+	private toasterService: ToasterService,
+	public token:TokenService, 
+	public userData: UserDataService
+) {}
+```
 
 ### _public tryLogin()_
 
@@ -16,7 +29,11 @@
 
 
 ## ChecarloginService
-* **constructor** (`token:TokenService`)
+```
+constructor(
+	public token:TokenService
+) { }
+```
 
 ### _public isLogin()_
 * **Sintaxe**
@@ -33,7 +50,13 @@ public isLogin(){
 * **Descrição:** Função que valida se o usuário está logado no sistema
 
 ## LoginGuard
-* **constructor** (`router:Router, loginService:LoginService, token:TokenService`)
+```
+constructor(
+	private router: Router,
+	private loginService: LoginService,
+	public token:TokenService
+) { }
+```
 
 ### _canActivate()_
 * **Sintaxe**
