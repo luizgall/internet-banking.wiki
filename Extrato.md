@@ -1,7 +1,7 @@
 ## ExtratoComponent
 **selector:** `app-extrato`
 
-**constructor** (`extratoService: ExtratoService, http: HttpClient, global: Globals, token:TokenService`)
+**constructor** `(extratoService: ExtratoService, http: HttpClient, global: Globals, token:TokenService)`
 
 ## ExtratoService
 
